@@ -1,0 +1,709 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Une page de cours moderne pour apprendre la programmation et le C# (C Sharp) en 2026." />
+  <title>Cours de Programmation — Apprendre le C#</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script defer src="assets/app.js"></script>
+</head>
+
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">C#</span>
+        <div class="brand__text">
+          <div class="brand__name">Cours de Programmation</div>
+          <div class="brand__tag">Apprendre le C# (C Sharp)  édition 2026</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="nav__link" href="#programme">Programme</a>
+        <a class="nav__link" href="#exercices">Exercices</a>
+        <a class="nav__link" href="#apropos">À propos</a>
+      </nav>
+
+      <div class="actions">
+        <button class="btn btn--ghost" id="themeToggle" type="button" aria-label="Basculer thème clair/sombre">Thème</button>
+        <a class="btn btn--primary" href="#demarrer">Démarrer</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="demarrer">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Cours structuré • supports PDF • exercices corrigés</p>
+          <h1>Apprends à programmer proprement et maîtrise le <span class="grad">C#</span>.</h1>
+          <p class="lead">Ce support te guide des bases jusqu’aux méthodes et collections, avec des exercices et des corrigés.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#programme">Voir le plan du cours</a>
+            <a class="btn btn--soft" href="#exercices">Voir les exercices</a>
+          </div>
+          <div class="badges" role="list" aria-label="Points clés">
+            <div class="badge" role="listitem">Niveau: débutant  intermédiaire</div>
+            <div class="badge" role="listitem">C# + .NET</div>
+            <div class="badge" role="listitem">Approche projets</div>
+          </div>
+        </div>
+
+        <div class="hero__panel">
+          <div class="panel">
+            <div class="panel__header">
+              <div class="panel__title">Objectifs</div>
+              <div class="panel__meta">PDF 1 à 8</div>
+            </div>
+            <ul class="checklist">
+              <li>Comprendre les bases de la programmation</li>
+              <li>Écrire des programmes console en C#</li>
+              <li>Manipuler strings, conditions, boucles</li>
+              <li>Travailler avec tableaux et List&lt;T&gt;</li>
+              <li>Structurer le code avec des méthodes</li>
+            </ul>
+            <div class="panel__footer"><a class="link" href="#exercices">Commencer par un exercice</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="programme">
+      <div class="container">
+        <div class="section__head">
+          <h2>Programme du cours (PDF 1 à 8)</h2>
+          <p class="muted">Ouvre chaque support PDF depuis la carte correspondante.</p>
+        </div>
+        <div class="grid cards" id="programmeCards"></div>
+      </div>
+    </section>
+
+    <section class="section" id="exercices">
+      <div class="container">
+        <div class="section__head">
+          <h2>Exercices (avec corrigés)</h2>
+          <p class="muted">Fais dabord, puis ouvre le corrigé (détails).</p>
+        </div>
+
+        <div class="stack exercises">
+          <div class="exerciseGroup">
+            <div class="exerciseGroup__head">
+              <h3>1) Introduction à la programmation</h3>
+              <a class="link" href="pdf/Tutorial1C%23.pdf" target="_blank" rel="noreferrer">Ouvrir le PDF</a>
+            </div>
+            <div class="grid cards cards--2">
+              <article class="card">
+                <h3>Exercice 1.1  Hello, C#</h3>
+                <p>Affiche <em>Hello C#</em>, puis une deuxième ligne avec ton prénom.</p>
+                <div class="meta">Tutoriel 1  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">Console.WriteLine("Hello C#");
+Console.WriteLine("Prénom: Alex");</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 1.2  Cartouche 3 lignes</h3>
+                <p>Affiche titre, auteur, date sur 3 lignes.</p>
+                <div class="meta">Tutoriel 1  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">Console.WriteLine("====================");
+Console.WriteLine("Cours de C#  Jour 1");
+Console.WriteLine("Auteur: (ton nom)");
+Console.WriteLine("====================");</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 1.3  Corriger une erreur</h3>
+                <p>Corrige le code pour quil compile.</p>
+                <div class="meta">Tutoriel 1  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">// Console.WriteLine("Bonjour);
+Console.WriteLine("Bonjour");</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 1.4  Erreur logique</h3>
+                <p>Corrige 2 + 2 = 22.</p>
+                <div class="meta">Tutoriel 1  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int a = 2;
+int b = 2;
+Console.WriteLine($"2 + 2 = {a + b}");</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 1.5  Variables</h3>
+                <p>Crée 3 variables et affiche une phrase.</p>
+                <div class="meta">Tutoriel 1  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">string nom = "Alex";
+string ville = "Rabat";
+int age = 20;
+Console.WriteLine($"Je m'appelle {nom}, j'ai {age} ans et j'habite à {ville}.");</code></pre>
+                </details>
+              </article>
+            </div>
+          </div>
+
+          <div class="exerciseGroup">
+            <div class="exerciseGroup__head">
+              <h3>2) Notions de base (variables, types, opérateurs, I/O)</h3>
+              <a class="link" href="pdf/tutorial2C%23.pdf" target="_blank" rel="noreferrer">Ouvrir le PDF</a>
+            </div>
+            <div class="grid cards cards--2">
+              <article class="card">
+                <h3>Exercice 2.1  Celsius  Fahrenheit</h3>
+                <p>Demande une température en °C, convertis en °F.</p>
+                <div class="meta">Tutoriel 2  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">Console.Write("Température en °C: ");
+double c = double.Parse(Console.ReadLine() ?? "0");
+double f = (c * 9.0 / 5.0) + 32;
+Console.WriteLine($"{c:F1} °C = {f:F1} °F");</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 2.2  Rectangle</h3>
+                <p>Calcule aire et périmètre à partir de largeur/hauteur.</p>
+                <div class="meta">Tutoriel 2  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">Console.Write("Largeur: ");
+double w = double.Parse(Console.ReadLine() ?? "0");
+Console.Write("Hauteur: ");
+double h = double.Parse(Console.ReadLine() ?? "0");
+Console.WriteLine($"Aire = {w * h}, Périmètre = {2 * (w + h)}");</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 2.3  Cercle</h3>
+                <p>Calcule circonférence et aire.</p>
+                <div class="meta">Tutoriel 2  facile  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">Console.Write("Rayon: ");
+double r = double.Parse(Console.ReadLine() ?? "0");
+double circonf = 2 * Math.PI * r;
+double aire = Math.PI * r * r;
+Console.WriteLine($"Circonférence = {circonf:F2}");
+Console.WriteLine($"Aire = {aire:F2}");</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 2.4  TryParse</h3>
+                <p>Demande un entier et redemande si invalide.</p>
+                <div class="meta">Tutoriel 2  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int n;
+while (true)
+{
+    Console.Write("Entier: ");
+    if (int.TryParse(Console.ReadLine(), out n)) break;
+    Console.WriteLine("Entrée invalide. Réessaie.");
+}
+Console.WriteLine($"Tu as saisi: {n}");</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 2.5  Moyenne</h3>
+                <p>Lis 5 entiers et affiche la moyenne.</p>
+                <div class="meta">Tutoriel 2  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int somme = 0;
+for (int i = 1; i &lt;= 5; i++)
+{
+    Console.Write($"Nombre {i}/5: ");
+    somme += int.Parse(Console.ReadLine() ?? "0");
+}
+Console.WriteLine($"Moyenne = {somme / 5.0:F2}");</code></pre>
+                </details>
+              </article>
+            </div>
+          </div>
+
+          <div class="exerciseGroup">
+            <div class="exerciseGroup__head">
+              <h3>3) String et Math</h3>
+              <a class="link" href="pdf/tutorial3C%23.pdf" target="_blank" rel="noreferrer">Ouvrir le PDF</a>
+            </div>
+            <div class="grid cards cards--2">
+              <article class="card">
+                <h3>Exercice 3.1  Compter un caractère</h3>
+                <p>Compte les occurrences dun caractère dans une phrase.</p>
+                <div class="meta">Tutoriel 3  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">Console.Write("Phrase: ");
+string phrase = Console.ReadLine() ?? "";
+Console.Write("Caractère: ");
+string s = Console.ReadLine() ?? "";
+char c = s.Length &gt; 0 ? s[0] : '\0';
+
+int count = 0;
+foreach (char ch in phrase)
+    if (ch == c) count++;
+
+Console.WriteLine($"Occurrences: {count}");</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 3.2  Domaine dun email</h3>
+                <p>Affiche ce quil y a après @.</p>
+                <div class="meta">Tutoriel 3  facile  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">Console.Write("Email: ");
+string email = Console.ReadLine() ?? "";
+int at = email.IndexOf('@');
+if (at &lt; 0 || at == email.Length - 1) Console.WriteLine("Email invalide");
+else Console.WriteLine(email.Substring(at + 1));</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 3.3  Dés (Random)</h3>
+                <p>Simule 10 lancers dun dé.</p>
+                <div class="meta">Tutoriel 3  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">var rnd = new Random();
+for (int i = 0; i &lt; 10; i++)
+{
+    Console.Write(rnd.Next(1, 7));
+    Console.Write(i &lt; 9 ? " " : "\n");
+}</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 3.4  Arrondir</h3>
+                <p>Arrondis un prix à 2 décimales.</p>
+                <div class="meta">Tutoriel 3  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">double p = double.Parse(Console.ReadLine() ?? "0");
+Console.WriteLine($"{Math.Round(p, 2):F2}");</code></pre>
+                </details>
+              </article>
+              <article class="card">
+                <h3>Exercice 3.5  Mot de passe</h3>
+                <p>Valide: longueur  8, 1 chiffre, 1 majuscule, 1 minuscule.</p>
+                <div class="meta">Tutoriel 3  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">string pwd = Console.ReadLine() ?? "";
+bool hasDigit = false, hasUpper = false, hasLower = false;
+foreach (char ch in pwd)
+{
+    if (char.IsDigit(ch)) hasDigit = true;
+    else if (char.IsUpper(ch)) hasUpper = true;
+    else if (char.IsLower(ch)) hasLower = true;
+}
+bool ok = pwd.Length &gt;= 8 &amp;&amp; hasDigit &amp;&amp; hasUpper &amp;&amp; hasLower;
+Console.WriteLine(ok ? "Valide" : "Invalide");</code></pre>
+                </details>
+              </article>
+            </div>
+          </div>
+
+          <div class="exerciseGroup">
+            <div class="exerciseGroup__head">
+              <h3>4) Conditions (if/else/switch)</h3>
+              <a class="link" href="pdf/tutorial4C%23.pdf" target="_blank" rel="noreferrer">Ouvrir le PDF</a>
+            </div>
+            <div class="grid cards cards--2">
+              <article class="card"><h3>Exercice 4.1  Division sécurisée</h3><p>Gère la division par zéro.</p><div class="meta">Tutoriel 4  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">double a = double.Parse(Console.ReadLine() ?? "0");
+double b = double.Parse(Console.ReadLine() ?? "0");
+if (b == 0) Console.WriteLine("Division par zéro");
+else Console.WriteLine(a / b);</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 4.2  Mention</h3><p>Affiche une mention selon une note /20.</p><div class="meta">Tutoriel 4  facile  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">double n = double.Parse(Console.ReadLine() ?? "0");
+if (n &lt; 10) Console.WriteLine("Insuffisant");
+else if (n &lt; 12) Console.WriteLine("Passable");
+else if (n &lt; 14) Console.WriteLine("Bien");
+else Console.WriteLine("Très bien");</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 4.3  Jour de la semaine</h3><p>1..7  Lundi..Dimanche.</p><div class="meta">Tutoriel 4  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int j = int.Parse(Console.ReadLine() ?? "0");
+switch (j)
+{
+  case 1: Console.WriteLine("Lundi"); break;
+  case 2: Console.WriteLine("Mardi"); break;
+  case 3: Console.WriteLine("Mercredi"); break;
+  case 4: Console.WriteLine("Jeudi"); break;
+  case 5: Console.WriteLine("Vendredi"); break;
+  case 6: Console.WriteLine("Samedi"); break;
+  case 7: Console.WriteLine("Dimanche"); break;
+  default: Console.WriteLine("Invalide"); break;
+}</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 4.4  Maximum de 3 nombres</h3><p>Affiche le plus grand.</p><div class="meta">Tutoriel 4  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int a = int.Parse(Console.ReadLine() ?? "0");
+int b = int.Parse(Console.ReadLine() ?? "0");
+int c = int.Parse(Console.ReadLine() ?? "0");
+int max = a;
+if (b &gt; max) max = b;
+if (c &gt; max) max = c;
+Console.WriteLine(max);</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 4.5  Mini calculatrice</h3><p>2 nombres + opérateur (+,-,*,/).</p><div class="meta">Tutoriel 4  intermédiaire</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">double x = double.Parse(Console.ReadLine() ?? "0");
+string op = Console.ReadLine() ?? "+";
+double y = double.Parse(Console.ReadLine() ?? "0");
+
+switch (op)
+{
+  case "+": Console.WriteLine(x + y); break;
+  case "-": Console.WriteLine(x - y); break;
+  case "*": Console.WriteLine(x * y); break;
+  case "/": Console.WriteLine(y == 0 ? "Division par zéro" : (x / y).ToString()); break;
+  default: Console.WriteLine("Opérateur invalide"); break;
+}</code></pre>
+                </details>
+              </article>
+            </div>
+          </div>
+
+          <div class="exerciseGroup">
+            <div class="exerciseGroup__head">
+              <h3>5) Boucles (while/for/do...while)</h3>
+              <a class="link" href="pdf/tutorial5C%23.pdf" target="_blank" rel="noreferrer">Ouvrir le PDF</a>
+            </div>
+            <div class="grid cards cards--2">
+              <article class="card"><h3>Exercice 5.1  Somme de 1 à N</h3><p>Calcule 1+...+N.</p><div class="meta">Tutoriel 5  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int n = int.Parse(Console.ReadLine() ?? "0");
+int somme = 0;
+for (int i = 1; i &lt;= n; i++) somme += i;
+Console.WriteLine(somme);</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 5.2  Factorielle</h3><p>Calcule N!.</p><div class="meta">Tutoriel 5  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int n = int.Parse(Console.ReadLine() ?? "0");
+long fact = 1;
+for (int i = 2; i &lt;= n; i++) fact *= i;
+Console.WriteLine(fact);</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 5.3  Table 1..10</h3><p>Affiche une table.</p><div class="meta">Tutoriel 5  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">for (int r = 1; r &lt;= 10; r++)
+{
+  for (int c = 1; c &lt;= 10; c++) Console.Write($"{r*c,4}");
+  Console.WriteLine();
+}</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 5.4  Triangle</h3><p>Triangle détoiles H lignes.</p><div class="meta">Tutoriel 5  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int h = int.Parse(Console.ReadLine() ?? "0");
+for (int r = 1; r &lt;= h; r++)
+{
+  for (int k = 0; k &lt; r; k++) Console.Write("*");
+  Console.WriteLine();
+}</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 5.5  Deviner le nombre</h3><p>1..100 à deviner.</p><div class="meta">Tutoriel 5  intermédiaire</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">var rnd = new Random();
+int secret = rnd.Next(1, 101);
+int guess;
+do
+{
+  guess = int.Parse(Console.ReadLine() ?? "0");
+  if (guess &lt; secret) Console.WriteLine("Plus grand");
+  else if (guess &gt; secret) Console.WriteLine("Plus petit");
+} while (guess != secret);
+Console.WriteLine("Bravo");</code></pre>
+                </details>
+              </article>
+            </div>
+          </div>
+
+          <div class="exerciseGroup">
+            <div class="exerciseGroup__head">
+              <h3>6) Tableaux (1D) et matrices (2D)</h3>
+              <a class="link" href="pdf/tutorial6C%23.pdf" target="_blank" rel="noreferrer">Ouvrir le PDF</a>
+            </div>
+            <div class="grid cards cards--2">
+              <article class="card"><h3>Exercice 6.1  Moyenne dun tableau</h3><p>Saisie 10 entiers, moyenne.</p><div class="meta">Tutoriel 6  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int[] t = new int[10];
+int sum = 0;
+for (int i = 0; i &lt; t.Length; i++)
+{
+  t[i] = int.Parse(Console.ReadLine() ?? "0");
+  sum += t[i];
+}
+Console.WriteLine(sum / (double)t.Length);</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 6.2  Max et index</h3><p>Affiche max + index.</p><div class="meta">Tutoriel 6  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int[] t = { 4, 9, -2, 9, 7 };
+int max = t[0], idx = 0;
+for (int i = 1; i &lt; t.Length; i++)
+  if (t[i] &gt; max) { max = t[i]; idx = i; }
+Console.WriteLine($"Max={max} idx={idx}");</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 6.3  Inverser</h3><p>Crée un tableau inversé.</p><div class="meta">Tutoriel 6  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int[] a = { 1,2,3,4,5 };
+int[] b = new int[a.Length];
+for (int i = 0; i &lt; a.Length; i++) b[i] = a[a.Length - 1 - i];
+Console.WriteLine(string.Join(", ", b));</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 6.4  Occurrences</h3><p>Compte une valeur.</p><div class="meta">Tutoriel 6  facile  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int[] t = { 2,7,2,2,9,7 };
+int val = 2, count = 0;
+foreach (int x in t) if (x == val) count++;
+Console.WriteLine(count);</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 6.5  Matrice 33</h3><p>Somme des éléments.</p><div class="meta">Tutoriel 6  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">int[,] m = { {1,2,3},{4,5,6},{7,8,9} };
+int sum = 0;
+for (int i = 0; i &lt; m.GetLength(0); i++)
+  for (int j = 0; j &lt; m.GetLength(1); j++)
+    sum += m[i,j];
+Console.WriteLine(sum);</code></pre>
+                </details>
+              </article>
+            </div>
+          </div>
+
+          <div class="exerciseGroup">
+            <div class="exerciseGroup__head">
+              <h3>7) List&lt;T&gt;</h3>
+              <a class="link" href="pdf/tutorial7C%23.pdf" target="_blank" rel="noreferrer">Ouvrir le PDF</a>
+            </div>
+            <div class="grid cards cards--2">
+              <article class="card"><h3>Exercice 7.1  Prénoms</h3><p>Saisie jusquà vide, trie, affiche.</p><div class="meta">Tutoriel 7  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">var noms = new List&lt;string&gt;();
+while (true)
+{
+  string s = (Console.ReadLine() ?? "").Trim();
+  if (s == "") break;
+  noms.Add(s);
+}
+
+noms.Sort();
+foreach (var n in noms) Console.WriteLine(n);</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 7.2  Supprimer</h3><p>Supprime un item si présent.</p><div class="meta">Tutoriel 7  facile  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">var courses = new List&lt;string&gt; { "lait", "pain", "riz" };
+string item = (Console.ReadLine() ?? "").Trim();
+Console.WriteLine(courses.Remove(item) ? "Supprimé" : "Introuvable");</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 7.3  Uniques</h3><p>Supprime les doublons.</p><div class="meta">Tutoriel 7  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">var src = new List&lt;int&gt; { 3,1,3,2,1,5,2 };
+var uniq = new List&lt;int&gt;();
+foreach (int x in src) if (!uniq.Contains(x)) uniq.Add(x);
+Console.WriteLine(string.Join(", ", uniq));</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 7.4  Mini Todo</h3><p>Menu console (ajouter/lister/terminer).</p><div class="meta">Tutoriel 7  intermédiaire</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">class Todo { public string Titre { get; set; } = ""; public bool Fait { get; set; } }
+var todos = new List&lt;Todo&gt;();
+while (true)
+{
+  Console.WriteLine("1) Ajouter 2) Lister 3) Terminer 4) Quitter");
+  string choix = Console.ReadLine() ?? "";
+  if (choix == "1")
+  {
+    Console.Write("Titre: ");
+    todos.Add(new Todo { Titre = Console.ReadLine() ?? "" });
+  }
+  else if (choix == "2")
+  {
+    for (int i = 0; i &lt; todos.Count; i++)
+      Console.WriteLine($"{i}) [{(todos[i].Fait ? "x" : " ")}] {todos[i].Titre}");
+  }
+  else if (choix == "3")
+  {
+    if (int.TryParse(Console.ReadLine(), out int idx) &amp;&amp; idx &gt;= 0 &amp;&amp; idx &lt; todos.Count)
+      todos[idx].Fait = true;
+  }
+  else if (choix == "4") break;
+}</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 7.5  Statistiques</h3><p>Min, max, moyenne jusquà stop.</p><div class="meta">Tutoriel 7  intermédiaire</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">var values = new List&lt;double&gt;();
+while (true)
+{
+  string s = Console.ReadLine() ?? "";
+  if (s.Trim().ToLower() == "stop") break;
+  if (double.TryParse(s, out double v)) values.Add(v);
+}
+if (values.Count == 0) return;
+
+double min = values[0], max = values[0], sum = 0;
+foreach (var v in values) { if (v &lt; min) min = v; if (v &gt; max) max = v; sum += v; }
+Console.WriteLine($"Min={min} Max={max} Moy={sum / values.Count:F2}");</code></pre>
+                </details>
+              </article>
+            </div>
+          </div>
+
+          <div class="exerciseGroup">
+            <div class="exerciseGroup__head">
+              <h3>8) Méthodes (procédures, fonctions, ref/out)</h3>
+              <a class="link" href="pdf/tutorial8C%23.pdf" target="_blank" rel="noreferrer">Ouvrir le PDF</a>
+            </div>
+            <div class="grid cards cards--2">
+              <article class="card"><h3>Exercice 8.1  LireEntier(prompt)</h3><p>Lit un entier avec validation.</p><div class="meta">Tutoriel 8  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">static int LireEntier(string prompt)
+{
+  while (true)
+  {
+    Console.Write(prompt);
+    if (int.TryParse(Console.ReadLine(), out int n)) return n;
+    Console.WriteLine("Entrée invalide.");
+  }
+}
+Console.WriteLine(LireEntier("x: "));</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 8.2  Somme(a, b)</h3><p>Retourne la somme.</p><div class="meta">Tutoriel 8  facile</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">static int Somme(int a, int b) =&gt; a + b;
+Console.WriteLine(Somme(2, 3));</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 8.3  Swap (ref)</h3><p>Échange 2 entiers.</p><div class="meta">Tutoriel 8  moyenne</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">static void Swap(ref int a, ref int b)
+{
+  int t = a; a = b; b = t;
+}
+int x = 5, y = 9;
+Swap(ref x, ref y);
+Console.WriteLine($"x={x}, y={y}");</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 8.4  TryDivide (out)</h3><p>Retourne true/false + résultat.</p><div class="meta">Tutoriel 8  intermédiaire</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">static bool TryDivide(double a, double b, out double result)
+{
+  if (b == 0) { result = 0; return false; }
+  result = a / b;
+  return true;
+}
+Console.WriteLine(TryDivide(10, 2, out double r) ? r : "Impossible");</code></pre>
+                </details>
+              </article>
+              <article class="card"><h3>Exercice 8.5  Parser x,y</h3><p>Parse en 2 entiers via out.</p><div class="meta">Tutoriel 8  intermédiaire</div>
+                <details class="details"><summary>Voir la solution</summary>
+<pre><code class="language-csharp">static bool TryParsePoint(string s, out int x, out int y)
+{
+  x = 0; y = 0;
+  var parts = s.Split(',');
+  return parts.Length == 2
+    &amp;&amp; int.TryParse(parts[0].Trim(), out x)
+    &amp;&amp; int.TryParse(parts[1].Trim(), out y);
+}
+string input = Console.ReadLine() ?? "";
+Console.WriteLine(TryParsePoint(input, out int px, out int py) ? $"x={px}, y={py}" : "Format invalide");</code></pre>
+                </details>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apropos">
+      <div class="container">
+        <div class="section__head">
+          <h2>À propos de moi</h2>
+          <p class="muted">Wildguins Duclona  Étudiant en programmation informatique</p>
+        </div>
+
+        <div class="stack">
+          <div class="callout">
+            <h3>Profil</h3>
+            <p>Étudiant en programmation informatique avec des compétences en développement de logiciels, gestion de bases de données et réseautique. Expérience en travail d'équipe et en communication efficace.</p>
+          </div>
+
+          <div class="grid cards">
+            <article class="card">
+              <h3>Contact</h3>
+              <ul class="list">
+                <li><a class="link" href="mailto:Duclonawildguins23@gmail.com">Duclonawildguins23@gmail.com</a></li>
+                <li><a class="link" href="tel:+16134048795">(613) 404-8795</a></li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Formation</h3>
+              <ul class="list"><li>DEC en programmation informatique  Collège La Cité (en cours)</li></ul>
+            </article>
+            <article class="card">
+              <h3>Langues</h3>
+              <ul class="list"><li>Français (avancé)</li><li>Anglais (intermédiaire)</li></ul>
+            </article>
+          </div>
+
+          <div class="grid cards">
+            <article class="card">
+              <h3>Compétences techniques</h3>
+              <ul class="list">
+                <li>Programmation: C#, Kotlin, Java, Python (en cours dacquisition)</li>
+                <li>Web: HTML, CSS, JavaScript</li>
+                <li>Bases de données: SQL, NoSQL</li>
+                <li>Réseautique: TCP/IP, DNS, VPN</li>
+                <li>UI/UX: Figma</li>
+                <li>Applications: Android (mobile), Windows (bureau)</li>
+                <li>Analyse &amp; conception: analyse/conception de systèmes, POO</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Compétences comportementales</h3>
+              <ul class="list"><li>Travail d'équipe</li><li>Communication efficace</li><li>Résolution de problèmes</li><li>Adaptabilité</li></ul>
+            </article>
+            <article class="card">
+              <h3>Outils</h3>
+              <ul class="list"><li>IDE: Visual Studio, Visual Studio Code, Android Studio</li><li>Gestion de version: GitHub</li></ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__title">Cours de Programmation  C#</div>
+          <div class="muted">Par Wildguins Duclona  février 2026</div>
+        </div>
+        <div class="footer__right"><a class="link" href="#demarrer">Retour en haut </a></div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

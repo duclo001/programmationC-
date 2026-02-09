@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Lecture d'un tutoriel PDF (Cours C#)." />
+  <title>Lecture PDF — Cours C#</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <style>
+    .pdfPage {
+      min-height: 100vh;
+      display: grid;
+      grid-template-rows: auto 1fr;
+    }
+    .pdfFrameWrap {
+      padding: 16px 0 24px;
+    }
+    .pdfFrame {
+      width: 100%;
+      height: calc(100vh - 86px);
+      min-height: 560px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .pdfFrame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+    .pdfTools {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+    }
+    .pdfTitle {
+      font-weight: 850;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+    .pdfSub {
+      margin: 4px 0 0;
+    }
+    @media (max-width: 920px) {
+      .pdfTools { justify-content: flex-start; }
+      .pdfFrame { height: calc(100vh - 122px); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="pdfPage">
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <div class="brand">
+          <span class="brand__mark" aria-hidden="true">C#</span>
+          <div class="brand__text">
+            <div class="brand__name">Cours de Programmation</div>
+            <div class="brand__tag">Lecture du support PDF</div>
+          </div>
+        </div>
+
+        <div class="pdfTools">
+          <a class="btn btn--ghost" id="backLink" href="index.html">← Retour au cours</a>
+          <a class="btn btn--soft" id="openDirect" href="#" target="_blank" rel="noreferrer">Ouvrir le PDF</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container pdfFrameWrap">
+        <div>
+          <h1 class="pdfTitle" id="pdfTitle">PDF</h1>
+          <p class="muted pdfSub" id="pdfSub">Astuce : utilise “Retour au cours” pour revenir à la page principale.</p>
+        </div>
+
+        <div class="pdfFrame" role="region" aria-label="Document PDF">
+          <iframe id="pdfFrame" title="PDF"></iframe>
+        </div>
+
+        <p class="muted" id="pdfError" hidden style="margin-top: 12px;"></p>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const THEME_KEY = "webcsharp-theme";
+      const stored = localStorage.getItem(THEME_KEY);
+      if (stored === "light" || stored === "dark") {
+        document.documentElement.setAttribute("data-theme", stored);
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const fileParam = params.get("file") || "";
+      const from = (params.get("from") || "programme").toLowerCase();
+
+      const pdfTitle = document.getElementById("pdfTitle");
+      const pdfFrame = document.getElementById("pdfFrame");
+      const openDirect = document.getElementById("openDirect");
+      const backLink = document.getElementById("backLink");
+      const error = document.getElementById("pdfError");
+
+      const backTarget = from === "exercices" ? "index.html#exercices" : "index.html#programme";
+      backLink.href = backTarget;
+
+      const isSafeName = (name) => {
+        if (!name) return false;
+        if (name.includes("/") || name.includes("\\")) return false;
+        if (name.includes("..")) return false;
+        if (!name.toLowerCase().endsWith(".pdf")) return false;
+        return true;
+      };
+
+      if (!isSafeName(fileParam)) {
+        pdfTitle.textContent = "PDF introuvable";
+        openDirect.href = backTarget;
+        openDirect.textContent = "Retour";
+        pdfFrame.remove();
+        error.hidden = false;
+        error.textContent = "Aucun fichier PDF valide n’a été spécifié. Retourne à la page principale et réouvre un support.";
+        return;
+      }
+
+      // Build a safe URL under /pdf
+      const src = "pdf/" + encodeURIComponent(fileParam);
+      pdfTitle.textContent = fileParam;
+      openDirect.href = src;
+      pdfFrame.src = src;
+    })();
+  </script>
+</body>
+</html>
